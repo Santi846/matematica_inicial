@@ -1,4 +1,3 @@
-# src/plots/plot_inequality.py
 import numpy as np
 import sympy as sp
 import matplotlib.pyplot as plt
@@ -8,11 +7,11 @@ def plot_sign(expr, x_symbol, x_min=-10, x_max=10, title=""):
     xs = np.linspace(x_min, x_max, 2000)
     ys = f(xs)
 
-    plt.figure()
-    plt.axhline(0)
-    plt.plot(xs, ys)
-    plt.title(title)
-    plt.xlabel("x")
-    plt.ylabel("value")
-    plt.grid(True)
-    plt.show()
+    fig, ax = plt.subplots()
+    ax.axhline(0)
+    ax.plot(xs, ys)
+    ax.set_title(title)
+    ax.set_xlabel("x")
+    ax.set_ylabel("value")
+    ax.grid(True)
+    return fig

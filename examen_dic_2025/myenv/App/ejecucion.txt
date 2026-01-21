@@ -1,0 +1,5 @@
+// Activar el myenv
+& "C:\Users\aroch\OneDrive\Documentos\Desk\Development\FING\matematica_inicial\myenv\Scripts\Activate.ps1"
+
+//Ejecutar el programa
+streamlit run app.py
